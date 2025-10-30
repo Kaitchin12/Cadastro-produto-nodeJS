@@ -1,0 +1,11 @@
+create database bancoProduto;
+use bancoProduto;
+
+create table produto(
+id int auto_increment primary key,
+nomeProduto varchar(100) not null,
+preco int not null,
+descricao_Produto varchar(100) not null
+);
+
+select * from produto;
